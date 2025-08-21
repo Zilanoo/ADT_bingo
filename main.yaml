@@ -1,0 +1,206 @@
+- La run commence d'une bingo file.
+- INTERDIT de partager le celer à son coéquipier 
+- A chaque chien, il faudra lui donner 5 cuisses de volailes, attendre qu'il indique le coffre puis ouvrir le coffre
+- Les WBs seront notés uniquement avec leurs directions comme "S>", .link([ici]https://docs.google.com/drawings/d/1X8y5J9c6hpzh9WuvBoBGg32BtFqok2rpB7Z9-mQqbJg/edit) pour avoir toutes les directions.
+
+- Début de run:
+  - _Chest<Arc de soldat>:
+     movements:
+       - to: [-812.25,1967.25]
+         warp: true
+  - Descendre dans un trou du toit de ToT
+  - _Material<5 flèches normales>:
+      comment: Dans le pot
+      coord: [-832.43, 222.00, 1963.11]
+  - WB au camp boko:
+     coord: [-950.1875,1952.5625]
+  - _Equipment::Weapon<Epieu Boko>
+  - _Equipment::Shield<Couvercle de marmite>:
+     icon-map: null 
+  - _Material<6 piments>:
+     icon-map: null
+  - _Material<2 champignons>:
+     icon-map: null
+  - BLSS vers la maison du vieux ou WB:
+     coord: [-785.625,2256.75]
+  - .important(Tuer 2 pigeons)
+  - _Material<2 cuisses de volaile>:
+     comment: Issus des 2 pigeons
+  - _Material<2 champignons enduro>
+  - _Equipment::Weapon<Torche>:
+     icon-map: null
+  - _Equipment::Shield<Couvercle de marmite>:
+     icon-map: null
+  - BLSS vers le Relais de l'Orée de la Plaine:
+     coord: [-872,1424]
+  - .link([IST]https://ist.itntpiston.app/?c=H4sIAAAAAAACA61QzU7DMAy%2B5ynyCqDxAFSbJk5UC2hnr7FUq26duSkVPP2cbUwFpJ04%2BfOX5PvJy0CZgOkL%2FYMPDBn9yodESvlVD8ZtmSKq22K2pZJOQkJQw2%2BiTVumwgcy6ljJ7J88qMo8Gl9Ltqc3cFZ4LNLNZ40poZYtQ4%2FMEFoV6Y3YwVyRxrVO%2FZip6Yx6TonR5l4kuqiSDN%2FIu3KuNoUpLTTuX98cJ0rfuWmw7xCL7IL1c5UidFavcKPbU249MP%2FNW8iLW0El8xlcPQv86ereB1zYuh2yQLx4%2Fjpal%2B7%2FY7p0ueITjmh5HQkCAAA%3D) avec Terry: 
+     coord: [-1435,1288]
+     icon: tots
+     notes: .link([Ici]https://ist.itntpiston.app/?c=H4sIAAAAAAACA61QzU7DMAy%2B5ynyCqDxAFSbJk5UC2hnr7FUq26duSkVPP2cbUwFpJ04%2BfOX5PvJy0CZgOkL%2FYMPDBn9yodESvlVD8ZtmSKq22K2pZJOQkJQw2%2BiTVumwgcy6ljJ7J88qMo8Gl9Ltqc3cFZ4LNLNZ40poZYtQ4%2FMEFoV6Y3YwVyRxrVO%2FZip6Yx6TonR5l4kuqiSDN%2FIu3KuNoUpLTTuX98cJ0rfuWmw7xCL7IL1c5UidFavcKPbU249MP%2FNW8iLW0El8xlcPQv86ereB1zYuh2yQLx4%2Fjpal%2B7%2FY7p0ueITjmh5HQkCAAA%3D) pour avoir les instructions de l'IST
+  - Vendre 400 cuisses de volaile et en manger pour se réstaurer de la vie tout au long de la run
+  - Donner 5 cuisses de volaile au chien et attendre qu'il indique le chest pour le récupérer, pour les prochains chiens ces actions seront simplement indiquées par la ligne ci dessous avec l'icone du coffre
+  - _Chest<Chien de l'Orée de la Plaine>:
+     coord: [-1390.25,1257.25]
+     comment: Rubis argenté
+  - _Equipment::Weapon<Hache>:
+     icon-map: null
+     comment: Plantée sur la souche d'arbre
+  - WB N>:
+     coord: [-1356.375,1164.25]
+  - BLSS depuis une souche d'arbre vers le relais des Alpages:
+     coord: [-484,1216]
+  - _Chest<Chien des Alpages>:
+     coord: [528,3453.5]
+     comment: Rubis argenté
+  - WB S: 
+     coord: [545.5,3581]
+  - BLSS depuis le départ du Korok au dessus du shrine vers le relais du Lac:
+     coord: [1552.5,3520.75] 
+  - _Chest<Chien du Lac>:
+     comment: Lance des sylvains
+  - BLSS vers le village d'Ecaraille en suivant le tracée de la route en BLSS
+  - _Chest<Chien d'Ecaraille>:
+     coord: [2865.5,3441]
+     comment: Fragment d'étoile
+  - WB N
+  - WB N
+  - WB E 
+  - BLSS depuis un rocher sur la prairie vers le Relais des Géminés:
+     movements:
+      - to: [2848.5,3274]
+      - to: [2888,3083]
+      - to: [2990.5,3215.5]
+      - to: [1756,1930.5]
+  - _Chest<Chien des Géminés>: 
+     comment: Rubis argenté
+  - WB E depuis le haut de l'arbre:
+     movements:
+      - to: [1643,1863]
+      - to: [3275.5,2141.75]
+  - BLSS vers le village d'Elimith depuis un rare deposit au dessus de la cascade 
+  - WB S vers la maison de Link:
+     coord: [3315.5,2307.5]
+  - _Npc<Sérasieh>:
+     comment: Derrière la maison 
+  - _Npc<Sérasieh>:
+     comment: Attendre qu'il soit assis près du feu
+     notes: Acheter la maison 
+  - _Npc<Grosaillieh>:
+     comment: L'envoyer à Euzero
+  - WB N
+  - _Shop<Magasin à vetements>:
+     coord: [3335.25,2111.75]
+     notes: Acheter le doublet
+  - WB W vers le chien dans la pairie encloturée sous le laboratoire
+  - _Chest<Chien de la prairie>:
+     coord: [3599.25,2004]
+     comment: Rubis argenté
+  - WB W: 
+     coord: [3909.5,2030.5]
+  - BLSS vers le relais de l'Est d'Akkala depuis un arbre au bout de la foret:
+     coord: [4496,2236]
+  - _Tod::Night:
+     coord: [4242,-2729]
+     notes: A la marmite au relais (Make night = dormir jusqu'a la nuit)
+  - _Chest<Chien de l'Est d'Akkala>:
+     comment: 10 flèches électriques
+     icon-map: null
+  - BLSS vers le village d'Euzero:
+     coord: [3984,-1602]
+  - _Npc<Grosaillieh>
+  - _Npc<Grosaillieh>:
+     comment: Il faut parler 2 fois pour lui donner le bois
+  - WB S 
+  - WB S
+  - Activer le shrine Dah Hesho:
+     icon: shrine
+     coord: [3898,-1305]
+  - BLSS vers le relais du Sud d'Akkala
+  - _Chest<Chien du Sud d'Akkala>: 
+     coord: [3130,-1683]
+     comment: Espadon de chevalier
+  - WB W
+  - WB E
+  - WB E
+  - BLSS vers la Mine Sud depuis un étage en contrebat de la tour près des box en fer: 
+     movements:
+      - to: [3066.75,-1602]
+      - to: [3173.5,-1552.5]
+      - to: [3246.75,-1513.5]
+  - _Npc::Goron< Shantieh>:
+      coord: [1659,-1932]
+      notes: .important(Il faut lui parler de nuit) Il est assis près de la marmite la nuit
+  - _Warp::Shrine::DahHesho:
+     color: red 
+  - WB N
+  - _Npc<Grosaillieh>:
+     coord: [3984,-1602]
+  - _Npc<Grosaillieh>:
+     comment: Parler 2 fois oui
+  - _Warp::Shrine::KehNamut:
+     comment: (Cryo)
+  - BLSS vers le relais du Canyon Gerudo
+  - _Chest<Chien du Canyon Gerudo>:
+     coord: [-2807,2251]
+     comment: 10 flèches de glaces 
+  - WB W
+  - WB W vers le bazar Asssek 
+  - _Tod::Morning:
+     notes: A la marmite (Dormir jusqu'au matin)
+     coord: [-3268.75,2563.75]
+  - _Chest<Chien du bazar>:
+     comment: Arc de Chevalier
+     icon-map: null
+  - _Npc::Gerudo<Kornuieh>:
+      comment: Assise 
+      icon-map: null
+  - _Warp::Shrine::DahHesho:
+     color: yellow 
+  - WB N
+  - _Npc<Grosaillieh>:
+     coord: [3984,-1602]
+  - _Npc<Grosaillieh>:
+     comment: Parler 2 fois oui
+  - _Warp::Shrine::KehNamut
+  - BLSS vers le village Piaf 
+  - _Npc::Rito< Pervieh>:
+     comment: Assis près de la statue de la déesse vers le bas du village 
+     coord: [-3586.625,-1798.375]
+  - WB E> 
+  - WB E midair
+  - BLSS depuis un rocher vers le relais des Prairies Gelées:
+     coord: [-3081,-1521.5]
+  - _Chest<1er chien des Prairies Gelées>:
+     coord: [-1701,-2548]
+     comment: Fragement d'étoile
+  - _Chest<2eme chien des Prairies Gelées>:
+     comment: Lance Rémige 
+  - BLSS vers le relais de Delass
+  - _Chest<Chien de Delass>:
+     coord: [-1551,-1772]
+     comment: Rubis d'or
+  - WB SE 
+  - BLSS depuis un arbre vers le relais de la foret:
+     coord: [-1446,-1654]
+  - _Chest<Chien de la Foret>:
+      coord: [1023.9972977852849,-1143.511575158555]
+      comment: 10 Flèches de glaces
+  - WB N 
+  - BLSS vers le relais des Marécages depuis un arbre sur le chemin qui monte au dessus du shrine: 
+     coord: [1173.497297785285,-1277.511575158555]
+  - _Chest<Chien des Marécages>:
+     coord: [936.75,182.75]
+     comment: Opale
+  - _Warp::Shrine::DahHesho:
+     color: green 
+  - WB N vers l'arrière de la maison la plus à gauche 
+  - _Chest<Chien d'Euzero>:
+      comment: 5 flèches explosives
+      coord: [3915.25,-1618.75]
+
+  
+     
+
+
+
+
