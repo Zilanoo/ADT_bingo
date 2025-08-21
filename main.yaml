@@ -23,10 +23,13 @@
      icon-map: null
   - BLSS vers la maison du vieux ou WB:
      coord: [-785.625,2256.75]
-  - .important(Tuer 2 pigeons)
+  - .important(Tuer 2 pigeons):
+     notes: Un pigeon peut donner 2 cuisses auquel cas pas besoin d'en tuer 2
   - _Material<2 cuisses de volaile>:
      comment: Issus des 2 pigeons
   - _Material<2 champignons enduro>
+  - _Material<2 fagots de bois>:
+     comment: Depuis 2 arbres
   - _Equipment::Weapon<Torche>:
      icon-map: null
   - _Equipment::Shield<Couvercle de marmite>:
@@ -73,7 +76,7 @@
       - to: [1756,1930.5]
   - _Chest<Chien des Géminés>: 
      comment: Rubis argenté
-  - WB E depuis le haut de l'arbre:
+  - WB W depuis le haut de l'arbre:
      movements:
       - to: [1643,1863]
       - to: [3275.5,2141.75]
