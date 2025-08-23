@@ -36,10 +36,10 @@
      icon-map: null
   - BLSS vers le Relais de l'Orée de la Plaine:
      coord: [-872,1424]
-  - .link([IST]https://ist.itntpiston.app/?c=H4sIAAAAAAACA61QzU7DMAy%2B5ynyCqDxAFSbJk5UC2hnr7FUq26duSkVPP2cbUwFpJ04%2BfOX5PvJy0CZgOkL%2FYMPDBn9yodESvlVD8ZtmSKq22K2pZJOQkJQw2%2BiTVumwgcy6ljJ7J88qMo8Gl9Ltqc3cFZ4LNLNZ40poZYtQ4%2FMEFoV6Y3YwVyRxrVO%2FZip6Yx6TonR5l4kuqiSDN%2FIu3KuNoUpLTTuX98cJ0rfuWmw7xCL7IL1c5UidFavcKPbU249MP%2FNW8iLW0El8xlcPQv86ereB1zYuh2yQLx4%2Fjpal%2B7%2FY7p0ueITjmh5HQkCAAA%3D) avec Terry: 
+  - .link([IST]https://ist.itntpiston.app/?c=H4sIAAAAAAACA61QwU7DMAy95yvyC0zwA9WmaSeqBbSz11iq1bTO3JQKvh4nW1EZghOnPD877z37MFAiCPSB9sG6AAnto3WRhNKznJXbB%2FIoZo9Ji4o7dhFBFL%2BwNG1%2BBd4woIwVz%2FbJggjPo%2FI1J%2F36BYrCJks37zXGiJKrBD2GAK4V5l6JI8wVid%2FK1I%2BJmi7PLL0TszdeOFoIYaELXGmW%2BruqqVVoimupP1OY3WWiuOSnQc%2FCGt043dNUgtDpmpkbzYlSWyx%2F5L6LmLMX8GtM8zrgytccMTD4q%2Blda7vc4B9c1zY3%2FAmI1ihNEwIAAA%3D%3D) avec Terry: 
      coord: [-1435,1288]
      icon: tots
-     notes: .link([Ici]https://ist.itntpiston.app/?c=H4sIAAAAAAACA61QzU7DMAy%2B5ynyCqDxAFSbJk5UC2hnr7FUq26duSkVPP2cbUwFpJ04%2BfOX5PvJy0CZgOkL%2FYMPDBn9yodESvlVD8ZtmSKq22K2pZJOQkJQw2%2BiTVumwgcy6ljJ7J88qMo8Gl9Ltqc3cFZ4LNLNZ40poZYtQ4%2FMEFoV6Y3YwVyRxrVO%2FZip6Yx6TonR5l4kuqiSDN%2FIu3KuNoUpLTTuX98cJ0rfuWmw7xCL7IL1c5UidFavcKPbU249MP%2FNW8iLW0El8xlcPQv86ereB1zYuh2yQLx4%2Fjpal%2B7%2FY7p0ueITjmh5HQkCAAA%3D) pour avoir les instructions de l'IST
+     notes: .link([Ici]https://ist.itntpiston.app/?c=H4sIAAAAAAACA61QwU7DMAy95yvyC0zwA9WmaSeqBbSz11iq1bTO3JQKvh4nW1EZghOnPD877z37MFAiCPSB9sG6AAnto3WRhNKznJXbB%2FIoZo9Ji4o7dhFBFL%2BwNG1%2BBd4woIwVz%2FbJggjPo%2FI1J%2F36BYrCJks37zXGiJKrBD2GAK4V5l6JI8wVid%2FK1I%2BJmi7PLL0TszdeOFoIYaELXGmW%2BruqqVVoimupP1OY3WWiuOSnQc%2FCGt043dNUgtDpmpkbzYlSWyx%2F5L6LmLMX8GtM8zrgytccMTD4q%2Blda7vc4B9c1zY3%2FAmI1ihNEwIAAA%3D%3D) pour avoir les instructions de l'IST
   - Vendre 400 cuisses de volaile et en manger pour se réstaurer de la vie tout au long de la run
   - Donner 5 cuisses de volaile au chien et attendre qu'il indique le chest pour le récupérer, pour les prochains chiens ces actions seront simplement indiquées par la ligne ci dessous avec l'icone du coffre
   - _Chest<Chien de l'Orée de la Plaine>:
@@ -84,7 +84,8 @@
   - WB S vers la maison de Link:
      coord: [3315.5,2307.5]
   - _Npc<Sérasieh>:
-     comment: Derrière la maison 
+     comment: Derrière la maison
+     notes: Il faut lui parler de jour (ils vont vouloir pioncer de nuit)
   - _Npc<Sérasieh>:
      comment: Attendre qu'il soit assis près du feu
      notes: Acheter la maison 
